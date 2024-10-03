@@ -1,5 +1,3 @@
-### Page 2: Component 組件
-
 # Component 組件
 
 ## 功能
