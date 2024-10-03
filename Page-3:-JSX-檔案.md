@@ -107,4 +107,4 @@ const listItems = list.map((number) =>
 
 
 [上一頁: Component 組件](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-2:-Component-%E7%B5%84%E4%BB%B6)  
-[下一頁: React 中的事件處理](https://github.com/YourUsername/YourRepoName/wiki/React)
+[下一頁: React 中的事件處理](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-4:-React-%E4%B8%AD%E7%9A%84%E4%BA%8B%E4%BB%B6%E8%99%95%E7%90%86)
