@@ -29,5 +29,7 @@
      4. 每個組件只能回傳一個元素，若需回傳多個組件，需包在另一個 HTML 元素內
      5. **Fragment**: 使用 `<> </>` 包裝元素，避免多餘的 `div`
 
-[上一頁: 使用 Vite 建立 React 專案](https://github.com/YourUsername/YourRepoName/wiki/使用-Vite-建立-React-專案)  
-[下一頁: JSX 檔案](https://github.com/YourUsername/YourRepoName/wiki/JSX-檔案)
+[上一頁: 使用 Vite 建立 React 專案](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-1:-%E4%BD%BF%E7%94%A8-Vite-%E5%BB%BA%E7%AB%8B-React-%E5%B0%88%E6%A1%88
+)  
+[下一頁: JSX 檔案](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-3:-JSX-%E6%AA%94%E6%A1%88
+)
