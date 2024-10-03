@@ -51,4 +51,4 @@ React 中每個組件的 state 是獨立存在的，彼此之間互不影響。�
 
 
 [上一頁: React 中的 Props](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-6:-React-%E4%B8%AD%E7%9A%84-Props)  
-[下一頁: React 的 Render 渲染](https://github.com/YourUsername/YourRepoName/wiki/React-%E7%9A%84-Render-%E6%B8%B2%E6%9F%93)
+[下一頁: React 的 Render 渲染](https://github.com/Jacky-Jen-you/React-Learning-Notes/wiki/Page-8:-React-%E7%9A%84-Render-%E6%B8%B2%E6%9F%93)
