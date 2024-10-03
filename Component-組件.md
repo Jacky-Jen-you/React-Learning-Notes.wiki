@@ -1,14 +1,15 @@
 ### Page 2: Component 組件
 
-```markdown
 # Component 組件
 
 ## 功能
 1. 把多個 HTML 元素組裝再一起
+
 2. 把網頁拆成不同部分實作
 
 ## 建立方式
 1. **class** ( 以前較常見 )
+
 2. **function**
    - 規則 : 必須大寫開頭，否則 React 會報錯 ( Pascal Case, 駝峰式大小寫 )，React 為了區分是組件還是 HTML 元素
    - 使用方式 :
