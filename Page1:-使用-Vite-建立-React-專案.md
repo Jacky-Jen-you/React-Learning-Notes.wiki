@@ -1,5 +1,3 @@
-# 使用 Vite 建立 React 專案
-
 1. Command Terminal
 
    ```bash
